@@ -1,0 +1,2 @@
+ALTER TABLE "session" ADD COLUMN "created_at" timestamp (3) with time zone DEFAULT CURRENT_TIMESTAMP;--> statement-breakpoint
+ALTER TABLE "session" ADD COLUMN "updated_at" timestamp (3) with time zone;
